@@ -1,0 +1,51 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+*.tmp
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.tfvars
+*.tfvars.json
+
+# Ansible
+*.retry
+
+# Kubernetes local configs and generated secrets
+kubeconfig
+kubeconfig.*
+*secret*.yaml
+*secret*.yml
+
+# Vault local files
+vault-token
+vault-unseal-keys*
