@@ -18,3 +18,11 @@
 ```text
 feat(student01): add Babenko Andrii readme
 ```
+
+## Практична робота 2
+
+Матеріали для Linux Server Administration:
+
+- [Звіт і інструкція](practical-task-2-linux-server/README.md)
+- [Скрипт налаштування Ubuntu Server](practical-task-2-linux-server/scripts/setup-server.sh)
+- [Скрипт перевірки сервера](practical-task-2-linux-server/scripts/verify-server.sh)
