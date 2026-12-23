@@ -1,0 +1,6 @@
+# Local verification output and temporary evidence.
+artifacts/
+*.log
+*.pub
+*.key
+*.pem

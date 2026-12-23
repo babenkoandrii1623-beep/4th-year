@@ -1,0 +1,9 @@
+# Example SSH hardening drop-in.
+# Install as /etc/ssh/sshd_config.d/99-linux-server-lab.conf
+
+PubkeyAuthentication yes
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+ChallengeResponseAuthentication no
+PermitRootLogin no
+UsePAM yes
