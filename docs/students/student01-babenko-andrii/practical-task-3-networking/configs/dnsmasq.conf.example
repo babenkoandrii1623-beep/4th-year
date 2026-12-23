@@ -1,0 +1,15 @@
+# Example dnsmasq configuration for lab.local
+domain-needed
+bogus-priv
+domain=lab.local
+local=/lab.local/
+
+address=/app01.lab.local/10.20.20.10
+address=/app02.lab.local/10.20.20.11
+address=/git.lab.local/10.20.20.12
+
+# DHCP example for Management Network
+interface=management0
+dhcp-range=10.20.1.100,10.20.1.200,255.255.255.0,12h
+dhcp-option=option:router,10.20.1.1
+dhcp-option=option:dns-server,10.20.1.1
